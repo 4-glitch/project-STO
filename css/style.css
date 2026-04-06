@@ -1,0 +1,224 @@
+:root {
+    --accent-color: #e42535;
+    --yellow-color: #ffde00; 
+    --dark-color: #000000;   
+    --text-dark: #2b2b2b;    
+    --light-bg: #f8f9fa;     
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--light-bg);
+    scroll-behavior: smooth;
+}
+
+.text-accent {
+    color: var(--accent-color);
+}
+
+/* --- НАВІГАЦІЯ --- */
+.navbar {
+    background-color: var(--dark-color) !important; 
+    position: sticky; 
+    top: 0;
+    z-index: 1050;
+    width: 100%;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    letter-spacing: 2px; 
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    opacity: 0.8; 
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover, 
+.navbar-nav .nav-link.active {
+    opacity: 1;
+    color: var(--accent-color) !important; 
+}
+
+.nav-btn {
+    border: 2px solid var(--accent-color);
+    background-color: transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: var(--accent-color);
+    color: #ffffff !important;
+}
+
+.nav-phone {
+    transition: color 0.3s ease;
+}
+
+.nav-phone:hover {
+    color: var(--accent-color) !important;
+}
+
+/* --- КНОПКИ --- */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #ffffff !important;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+    background-color: #c91c29;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(228, 37, 53, 0.4);
+}
+
+/* --- ГОЛОВНИЙ ЕКРАН (HERO) --- */
+.hero-seamless {
+    min-height: 83vh; 
+    position: relative;
+    background: linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.8) 50%, rgba(0, 0, 0, 0.2) 100%), 
+                url('../assets/images/carlogo.jpg');
+    background-size: cover;          
+    background-position: center; 
+    background-repeat: no-repeat;
+}
+
+.hero-btn {
+    background-color: transparent; 
+    border: 2px solid #ffffff; 
+    color: #ffffff !important;
+    border-radius: 40px; 
+    padding: 12px 35px; 
+    font-size: 1.2rem; 
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+    background-color: var(--yellow-color); 
+    border-color: var(--yellow-color); 
+    color: #000 !important; 
+    transform: translateY(-3px); 
+}
+
+.hero-link {
+    color: #ffffff !important;
+    font-size: 1.2rem; 
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.hero-link:hover {
+    color: var(--yellow-color) !important; 
+}
+
+/* --- СТИЛІ КАРТОК (ПЕРЕВАГИ ТА ПОСЛУГИ) --- */
+.custom-card {
+    border-radius: 12px;
+    border-bottom: 4px solid transparent !important;
+    transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-8px);
+    border-bottom: 4px solid var(--accent-color) !important;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.custom-card i {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.custom-card:hover i {
+    transform: scale(1.2);
+}
+
+/* --- ФОРМА КОНТАКТІВ --- */
+.borderinpform {
+    border-radius: 15px;
+    background-color: #111111; /* Глибокий темний колір */
+    border: 1px solid #333;
+}
+
+/* Стилізація інпутів під темну тему */
+.custom-input {
+    background-color: #222222;
+    border: 1px solid #444;
+    color: #ffffff;
+    padding: 12px 15px;
+}
+
+.custom-input::placeholder {
+    color: #888888;
+}
+
+.custom-input:focus {
+    background-color: #333333;
+    border-color: var(--accent-color);
+    color: #ffffff;
+    box-shadow: 0 0 0 0.25rem rgba(228, 37, 53, 0.25);
+}
+
+/* --- КАРТА --- */
+.map-container {
+    line-height: 0;
+    margin-bottom: -1px; /* Прибирає мікро-зазор між картою та футером */
+}
+
+/* Робимо карту темною через CSS-фільтри */
+.map-container iframe,
+.map-container img {
+    filter: grayscale(100%) invert(92%) contrast(83%);
+}
+
+/* --- ФУТЕР --- */
+.bg-dark-custom {
+    background-color: #111111;
+}
+
+.letter-spacing-1 {
+    letter-spacing: 1px;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #6c757d; /* Сірий колір (text-secondary) */
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover,
+.hover-white:hover {
+    color: var(--accent-color) !important;
+    padding-left: 5px; /* Легкий зсув при наведенні для ефекту інтерактивності */
+}
+
+/* Круглі іконки соцмереж */
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: #222222;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--accent-color);
+    color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(228, 37, 53, 0.4);
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СТО</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="alternate" type="application/rss+xml" title="RSS Feed" href="rss.xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="main">
+    
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-3" href="#main">С<span class="text-accent">ТО</span></a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto fs-6 fw-semibold">
+                        <li class="nav-item"><a class="nav-link active px-3" href="#main">Головна</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#benefits">Переваги</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#services">Послуги</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="#contacts">Контакти</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link px-3" href="rss.xml">
+                                Оновлення <i class="bi bi-bell-fill"></i> 
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex flex-column flex-lg-row align-items-lg-center gap-3 mt-3 mt-lg-0">
+                        <a href="tel:+380123456789" class="text-white text-decoration-none fw-bold fs-5 nav-phone">
+                            +38 012 345 67 89
+                        </a>
+                        <a href="#contacts" class="btn btn-accent rounded-pill fw-bold px-4 nav-btn" style="color: #ffffff;">
+                            Залишити заявку
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-seamless d-flex align-items-center">
+        <div class="container relative-z-index text-white">
+            <div class="row">
+                <div class="col-lg-6 col-md-8">
+                    <h1 class="display-4 fw-bold mb-4">Надійний сервіс для вашого авто</h1>
+                    <p class="fs-5 mb-5" style="opacity: 0.8;">
+                        СТО — це точна діагностика та професійний ремонт.
+                        <br>Оригінальні запчастини та гарантія на всі роботи.
+                    </p>
+                    <div class="d-flex flex-wrap gap-4 align-items-center mt-4">
+                        <a href="#contacts" class="hero-btn fw-bold">Дізнатися вартість</a>
+                        <a href="#services" class="hero-link fw-bold d-flex align-items-center">
+                            Наші послуги <i class="bi bi-chevron-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="benefits" class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">Що ви <span class="text-accent">отримуєте?</span></h2>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card text-center p-3">
+                    <div class="card-body">
+                        <i class="bi bi-shield-check text-accent fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Гарантія якості</h5>
+                        <p class="card-text text-muted">Надаємо офіційну гарантію на всі виконані роботи та встановлені деталі.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card text-center p-3">
+                    <div class="card-body">
+                        <i class="bi bi-clock-history text-accent fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Швидкість</h5>
+                        <p class="card-text text-muted">Більшість ремонтних робіт виконується в день звернення клієнта.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card text-center p-3">
+                    <div class="card-body">
+                        <i class="bi bi-tags text-accent fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Чесні ціни</h5>
+                        <p class="card-text text-muted">Жодних прихованих платежів. Узгоджуємо вартість до початку ремонту.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card text-center p-3">
+                    <div class="card-body">
+                        <i class="bi bi-tools text-accent fs-1 mb-3"></i>
+                        <h5 class="card-title fw-bold">Сучасне обладнання</h5>
+                        <p class="card-text text-muted">Використовуємо дилерське обладнання для точної комп'ютерної діагностики.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="container py-5">
+        <h2 class="text-center mb-5 fw-bold">Наші <span class="text-accent">послуги</span></h2>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card p-2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Діагностика</h5>
+                        <p class="card-text text-muted">Повна перевірка ходової частини та комп'ютерна діагностика систем.</p>
+                        <hr>
+                        <p class="fw-bold mb-3">від 500 грн</p>
+                        <a href="#contacts" class="btn btn-outline-dark w-100">Записатися</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card p-2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Ремонт двигуна</h5>
+                        <p class="card-text text-muted">Заміна ременів ГРМ, усунення течій, капітальний ремонт двигунів.</p>
+                        <hr>
+                        <p class="fw-bold mb-3">від 1200 грн</p>
+                        <a href="#contacts" class="btn btn-outline-dark w-100">Записатися</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card p-2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Заміна мастила</h5>
+                        <p class="card-text text-muted">Експрес-заміна моторного мастила та всіх необхідних фільтрів.</p>
+                        <hr>
+                        <p class="fw-bold mb-3">від 300 грн</p>
+                        <a href="#contacts" class="btn btn-outline-dark w-100">Записатися</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 border-0 shadow-sm custom-card p-2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Автоелектрика</h5>
+                        <p class="card-text text-muted">Ремонт стартерів, генераторів та відновлення проводки автомобіля.</p>
+                        <hr>
+                        <p class="fw-bold mb-3">від 600 грн</p>
+                        <a href="#contacts" class="btn btn-outline-dark w-100">Записатися</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="container py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h2 class="fw-bold mb-4">Потрібна допомога?</h2>
+                <h3 class="fw-normal mb-4">Швидка починка вашого авто.</h3>
+                <p class="fs-5 text-muted mb-4">Залиште заявку, і наш менеджер зателефонує вам протягом 5 хвилин для уточнення деталей.</p>
+                <div class="d-flex align-items-center gap-3">
+                    <i class="bi bi-telephone-fill fs-2 text-accent"></i>
+                    <div>
+                        <p class="mb-0 text-muted">Телефонуйте прямо зараз</p>
+                        <a href="tel:+380123456789" class="fs-3 fw-bold text-dark text-decoration-none">+38 012 345 67 89</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6">
+                <div class="borderinpform shadow-lg p-5">
+                    <h4 class="text-white text-center mb-4">Онлайн запис</h4>
+                    <form action="#" id="bookingForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control custom-input" placeholder="Ваше ім'я" aria-label="First name" required>
+                        </div>
+                        <div class="mb-4">
+                            <input type="tel" class="form-control custom-input" placeholder="Номер телефону" aria-label="Phone number" required>
+                        </div>
+                        <div class="d-grid">
+                            <button class="btn btn-accent btn-lg fw-bold" type="submit" onclick="handleBooking(event)">
+                                Записатися на СТО
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="map-container mt-5 position-relative">
+        <img src="assets/images/map-static.svg" alt="Карта проїзду до AutoXata" class="w-100 object-fit-cover" style="height: 350px;">
+        
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background-color: rgba(0,0,0,0.4);"></div>
+
+        <div class="position-absolute top-50 start-50 translate-middle z-2">
+            <a href="https://maps.google.com/" target="_blank" class="btn btn-accent btn-lg fw-bold shadow-lg text-nowrap">
+                <i class="bi bi-geo-alt-fill me-2"></i>Прокласти маршрут
+            </a>
+        </div>
+    </div>
+
+    <footer class="bg-dark-custom text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6">
+                    <a class="navbar-brand fw-bold fs-3 mb-3 d-inline-block" href="#main">Auto<span class="text-accent">Xata</span></a>
+                    <p class="text-secondary pe-lg-4">Професійний ремонт та обслуговування автомобілів. Гарантія якості, прозорі ціни та швидкість виконання робіт.</p>
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-telegram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-4 text-uppercase fs-6 letter-spacing-1">Послуги</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#services">Діагностика</a></li>
+                        <li><a href="#services">Ходова частина</a></li>
+                        <li><a href="#services">Двигун</a></li>
+                        <li><a href="#services">Автоелектрика</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-4 text-uppercase fs-6 letter-spacing-1">Клієнтам</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#main">Головна</a></li>
+                        <li><a href="#benefits">Переваги</a></li>
+                        <li><a href="#contacts">Запис на СТО</a></li>
+                        <li><a href="#">Про нас</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="fw-bold mb-4 text-uppercase fs-6 letter-spacing-1">Контакти</h5>
+                    <ul class="list-unstyled text-secondary">
+                        <li class="mb-3 d-flex align-items-start">
+                            <i class="bi bi-geo-alt text-accent me-3 fs-5"></i> 
+                            <span>м. Дніпро, вул. Автомобільна, 10</span>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="bi bi-telephone text-accent me-3 fs-5"></i> 
+                            <a href="tel:+380123456789" class="text-secondary text-decoration-none hover-white">+38 012 345 67 89</a>
+                        </li>
+                        <li class="mb-3 d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3 fs-5"></i> 
+                            <span>Пн-Нд: 09:00 - 19:00</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            
+            <hr class="border-secondary my-4">
+            
+            <div class="text-center text-secondary">
+                <small>© 2026 СТО. Всі права захищені.</small>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+    <script src="/js/script.js"></script>
+</html>
