@@ -40,3 +40,27 @@
                 
             }, 1500);
         }
+
+        let mybutton = document.getElementById("backToTop");
+
+// Коли користувач прокручує сторінку
+window.onscroll = function() {
+    scrollFunction();
+};
+
+function scrollFunction() {
+    // Якщо прокрутили більше 300px, показуємо кнопку
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        mybutton.style.display = "block";
+    } else {
+        mybutton.style.display = "none";
+    }
+}
+
+// При натисканні повертаємось наверх
+mybutton.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth" // Плавний скрол
+    });
+});
